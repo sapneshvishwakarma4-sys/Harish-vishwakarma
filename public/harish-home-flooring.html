@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1C1917" />
+  <meta name="referrer" content="no-referrer" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' https://ais-pre-qfbc32ltuqaph4oa5cbkns-956957404491.asia-northeast1.run.app data:; script-src 'unsafe-inline'; form-action https://wa.me; base-uri 'none';"
+  />
+  <title>Harish Home Flooring &amp; Fitting | Decor Stone &amp; Tile Hub - Chhindwara</title>
+  <meta name="description" content="Chhindwara ki bharosemand tiles, Italian marble, Black Galaxy granite aur expert mistri fitting service. Free site visit, rate calculator aur WhatsApp booking." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --surface: #FFFFFF;
+      --surface-warm: #EFEAE0;
+      --dark: #1C1917;
+      --dark-card: #26221F;
+      --text: #1C1917;
+      --muted: #57534E;
+      --border: #E7E0D6;
+      --gold: #C88A1E;
+      --gold-light: #E2A83B;
+      --teal: #0F766E;
+      --terracotta: #C2410C;
+      --green: #16A34A;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 68px;
+    }
+    h1, h2, h3, .font-display { font-family: 'Playfair Display', Georgia, serif; margin: 0; }
+    p { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    button, input, select { font: inherit; }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+
+    /* Top Info Bar */
+    .topbar { background: #141210; color: #E7E5E4; font-size: 12px; padding: 8px 0; border-bottom: 1px solid #292524; }
+    .topbar-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 16px; }
+    .topbar strong { color: #FBBF24; }
+
+    /* Sticky Navbar */
+    .navbar { position: sticky; top: 0; z-index: 40; background: rgba(250, 248, 244, 0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .nav-inner { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { font-family: 'Playfair Display', Georgia, serif; font-size: 19px; font-weight: 700; color: var(--dark); white-space: nowrap; }
+    .nav-links { display: none; gap: 24px; font-size: 14px; font-weight: 600; color: #44403C; }
+    .nav-links a:hover { color: var(--gold); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; cursor: pointer; font-weight: 600; border-radius: 10px; min-height: 44px; padding: 10px 18px; transition: transform 0.15s ease, opacity 0.15s ease, background-color 0.15s ease; }
+    .btn:active { transform: scale(0.98); }
+    .btn-gold { background: linear-gradient(135deg, #D99B26, #B87D14); color: #1C1917; font-weight: 700; }
+    .btn-dark { background: var(--dark); color: #FFFFFF; }
+    .btn-dark:hover { background: var(--gold); color: #1C1917; }
+    .btn-outline { background: rgba(255,255,255,0.08); color: #FFFFFF; border: 1px solid #57534E; }
+    .btn-whatsapp { background: var(--green); color: #FFFFFF; }
+
+    /* Hero */
+    .hero { background: var(--dark); color: #F5F5F4; padding: 28px 0 44px; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: stretch; }
+    .hero-kicker { color: #FBBF24; font-size: 13px; font-weight: 600; margin-bottom: 10px; }
+    .hero h1 { font-size: clamp(28px, 5vw, 48px); line-height: 1.14; color: #FFFFFF; margin-bottom: 14px; }
+    .hero-desc { color: #D6D3D1; font-size: 15px; max-width: 56ch; margin-bottom: 24px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-media { position: relative; min-height: 250px; border-radius: 16px; overflow: hidden; border: 1px solid #44403C; background: linear-gradient(135deg, #292524, #451A03); }
+    .hero-media img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-caption { position: absolute; inset: auto 0 0 0; padding: 16px; background: linear-gradient(to top, rgba(0,0,0,0.88), rgba(0,0,0,0.35), transparent); font-size: 13px; }
+    .hero-caption strong { display: block; color: #FFFFFF; }
+    .hero-caption span { color: #FCD34D; font-size: 12px; }
+
+    /* Trust Strip */
+    .trust-strip { background: var(--bg); border-bottom: 1px solid var(--border); padding: 28px 0; }
+    .trust-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .trust-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+    .trust-num { font-size: 12px; font-weight: 700; color: var(--teal); }
+    .trust-card h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 16px; font-weight: 700; margin: 6px 0 4px; }
+    .trust-card p { font-size: 13px; color: var(--muted); }
+
+    /* Sections */
+    .section { padding: 48px 0; }
+    .section-dark { background: var(--dark); color: #F5F5F4; padding: 48px 0; }
+    .section-warm { background: var(--surface-warm); padding: 48px 0; border-top: 1px solid var(--border); }
+    .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 24px; }
+    .kicker { font-size: 12px; font-weight: 700; color: var(--teal); letter-spacing: 0.04em; margin-bottom: 6px; }
+    .section-title { font-size: clamp(24px, 3.5vw, 34px); line-height: 1.2; }
+    .section-sub { font-size: 14px; color: var(--muted); margin-top: 6px; max-width: 60ch; }
+
+    /* Filter Tabs */
+    .tabs { display: flex; flex-wrap: wrap; gap: 6px; padding: 6px; background: var(--surface-warm); border-radius: 12px; border: 1px solid var(--border); }
+    .tab-btn { border: 0; background: transparent; color: #44403C; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 8px; cursor: pointer; min-height: 40px; }
+    .tab-btn.active { background: var(--dark); color: #FFFFFF; }
+
+    /* Cards Grid */
+    .cards-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
+    .card-img-wrap { aspect-ratio: 4 / 3; position: relative; background: linear-gradient(135deg, #E7E0D6, #F5F0E6); overflow: hidden; }
+    .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .card-fallback { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 16px; text-align: center; font-weight: 700; color: #44403C; font-size: 14px; z-index: 0; }
+    .card-img-wrap img { position: relative; z-index: 1; }
+    .card-body { padding: 18px; }
+    .card-meta { font-size: 12px; font-weight: 600; color: var(--teal); margin-bottom: 6px; }
+    .card-title { font-size: 19px; font-weight: 700; margin-bottom: 6px; }
+    .card-desc { font-size: 13px; color: var(--muted); }
+    .card-rate { margin-top: 12px; padding-top: 10px; border-top: 1px solid #F5F0E6; display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; }
+    .card-foot { padding: 0 18px 18px; }
+    .card-foot .btn { width: 100%; font-size: 14px; }
+
+    /* Gallery Lightbox Cue */
+    .gallery-card { cursor: pointer; text-align: left; padding: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; }
+    .gallery-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.78), rgba(0,0,0,0.1), transparent); z-index: 2; display: flex; flex-direction: column; justify-content: flex-end; padding: 16px; color: #FFFFFF; }
+    .gallery-badge { position: absolute; top: 10px; right: 10px; z-index: 3; background: rgba(28,25,23,0.82); color: #FCD34D; font-size: 11px; font-weight: 600; padding: 5px 10px; border-radius: 8px; }
+    .gallery-foot { padding: 12px 16px; display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+
+    /* Craftsmanship */
+    .craft-grid { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; }
+    .steps-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 18px; }
+    .step-box { background: var(--dark-card); border: 1px solid #3F3A36; border-radius: 12px; padding: 14px; font-size: 13px; }
+    .step-box strong { color: #FBBF24; }
+
+    /* Calculator */
+    .calc-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; overflow: hidden; display: grid; grid-template-columns: 1fr; }
+    .calc-left { padding: 24px; }
+    .calc-right { background: linear-gradient(145deg, #0F766E, #134E4A); color: #FFFFFF; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; }
+    .preset-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
+    .preset-btn { border: 1px solid var(--border); background: var(--bg); color: var(--text); border-radius: 8px; padding: 7px 12px; font-size: 12px; font-weight: 600; cursor: pointer; min-height: 38px; }
+    .preset-btn.active { background: var(--teal); border-color: var(--teal); color: #FFFFFF; }
+    .form-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    label { display: block; font-size: 12px; font-weight: 600; color: #44403C; margin-bottom: 6px; }
+    input, select { width: 100%; min-height: 46px; padding: 10px 14px; border: 1px solid #D6D3D1; border-radius: 10px; background: var(--bg); color: var(--text); font-size: 15px; }
+    input:focus, select:focus { outline: 2px solid var(--gold); border-color: var(--gold); background: #FFFFFF; }
+    .calc-total { font-size: 28px; font-weight: 700; margin: 6px 0 18px; }
+    .calc-rows { border-top: 1px solid rgba(255,255,255,0.2); padding-top: 14px; display: grid; gap: 10px; font-size: 14px; }
+    .calc-row { display: flex; justify-content: space-between; gap: 12px; }
+
+    /* Booking */
+    .booking-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    .booking-card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 24px; }
+    .contact-card { background: var(--dark); color: #F5F5F4; border-radius: 20px; padding: 24px; }
+    .error-msg { color: #B91C1C; font-size: 12px; font-weight: 600; margin-top: 4px; min-height: 16px; }
+    .slip-box { background: #F0FDF4; border: 1px solid #86EFAC; border-radius: 16px; padding: 20px; margin-top: 16px; display: none; }
+    .slip-box.show { display: block; }
+    .slip-list { margin: 12px 0; display: grid; gap: 6px; font-size: 13px; }
+    .hidden { display: none !important; }
+
+    /* Lightbox Modal */
+    .modal { position: fixed; inset: 0; z-index: 60; background: rgba(12, 10, 9, 0.88); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; padding: 14px; }
+    .modal.open { display: flex; }
+    .modal-card { background: var(--surface); border-radius: 18px; max-width: 820px; width: 100%; max-height: 92vh; overflow-y: auto; border: 1px solid #44403C; }
+    .modal-head { background: var(--dark); color: #FFFFFF; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; }
+    .modal-img { width: 100%; max-height: 360px; object-fit: cover; background: #292524; }
+    .modal-body { padding: 20px; }
+    .icon-btn { width: 40px; height: 40px; border-radius: 8px; border: 0; background: #292524; color: #FFFFFF; font-size: 18px; cursor: pointer; }
+
+    /* Android Bottom Sticky Action Bar */
+    .mobile-bar { position: fixed; inset: auto 0 0 0; z-index: 45; background: rgba(28, 25, 23, 0.98); border-top: 1px solid #3F3A36; padding: 8px 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .mobile-bar .btn { min-height: 44px; font-size: 13px; border-radius: 10px; }
+
+    @media (min-width: 640px) {
+      .trust-grid, .steps-grid { grid-template-columns: repeat(2, 1fr); }
+      .cards-grid { grid-template-columns: repeat(2, 1fr); }
+      .form-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 960px) {
+      body { padding-bottom: 0; }
+      .mobile-bar { display: none; }
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.05fr 1fr; gap: 36px; }
+      .trust-grid { grid-template-columns: repeat(4, 1fr); }
+      .cards-grid { grid-template-columns: repeat(3, 1fr); }
+      .craft-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+      .calc-wrap { grid-template-columns: 1.35fr 1fr; }
+      .booking-grid { grid-template-columns: 1.35fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Info Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Pataleshwar, Chhota Baba Mandir, Chhindwara (M.P.)</span>
+      <span>Call / WhatsApp: <strong class="mono">+91 9131530687</strong></span>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">Harish Home Flooring</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#designs">Designs</a>
+        <a href="#project-gallery">Marble Gallery</a>
+        <a href="#fitting-work">Fitting</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#booking" class="btn btn-gold">Order Dein</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="hero-kicker">Decor Stone &amp; Tile Hub · Chhindwara</p>
+        <h1>Apne Ghar Ko Banayein Shandaar — Best Tiles, Marble Aur Expert Fitting</h1>
+        <p class="hero-desc">
+          Poora ghar ho ya sirf kitchen aur bathroom — hum dete hain best quality tiles, Italian marble, Black Galaxy granite aur anubhavi mistri dwara mazboot fitting. Free site visit ke liye aaj hi order karein.
+        </p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-gold">Fitting Ka Order Dein</a>
+          <a href="#designs" class="btn btn-outline">Designs Dekhein</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <img
+          src="https://ais-pre-qfbc32ltuqaph4oa5cbkns-956957404491.asia-northeast1.run.app/src/assets/images/hero_tile_marble_fitting_1796137462435.jpg"
+          alt="Marble aur tiles ki laser level fitting"
+          referrerpolicy="no-referrer"
+        />
+        <div class="hero-caption">
+          <strong>Live Site Work: Laser Level &amp; Clip Fitting</strong>
+          <span>100% Solid Mortar Bed · Zero-Hollow Guarantee</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Strip -->
+  <section class="trust-strip">
+    <div class="container trust-grid">
+      <div class="trust-card">
+        <span class="trust-num mono">01</span>
+        <h2>Free Site Visit &amp; Naap</h2>
+        <p>Chhindwara mein ghar aakar sahi naap aur rate batane ki suvidha.</p>
+      </div>
+      <div class="trust-card">
+        <span class="trust-num mono">02</span>
+        <h2>Material + Mistri Dono</h2>
+        <p>Tiles aur fitting dono ek saath lein ya sirf fitting service book karein.</p>
+      </div>
+      <div class="trust-card">
+        <span class="trust-num mono">03</span>
+        <h2>Laser Level Finishing</h2>
+        <p>Wet diamond cutting aur leveling clips se bilkul seedhe joints.</p>
+      </div>
+      <div class="trust-card">
+        <span class="trust-num mono">04</span>
+        <h2>100% Solid Fitting</h2>
+        <p>Full adhesive bed aur waterproof epoxy grouting ki mazbooti.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Designs Catalogue -->
+  <section id="designs" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Showroom Collection</p>
+          <h2 class="section-title">Hamare Popular Tiles &amp; Marble Designs</h2>
+          <p class="section-sub">Design pasand karein aur button dabakar seedha order form mein chunein.</p>
+        </div>
+        <div class="tabs" id="design-tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-filter="all">Sabhi</button>
+          <button type="button" class="tab-btn" data-filter="floor">Floor Tiles</button>
+          <button type="button" class="tab-btn" data-filter="kitchen-bath">Kitchen &amp; Bath</button>
+          <button type="button" class="tab-btn" data-filter="marble-granite">Marble &amp; Granite</button>
+        </div>
+      </div>
+
+      <div class="cards-grid" id="design-grid">
+        <article class="card design-item" data-cat="floor">
+          <div>
+            <div class="card-img-wrap">
+              <div class="card-fallback">Royal White Marble Finish (2×4 ft)</div>
+              <img src="https://ais-pre-qfbc32ltuqaph4oa5cbkns-956957404491.asia-northeast1.run.app/src/assets/images/design_royal_white_marble_1796137461421.jpg" alt="Royal White Marble Finish" referrerpolicy="no-referrer" />
+            </div>
+            <div class="card-body">
+              <p class="card-meta">Floor Tiles · 2×4 ft · High Glossy</p>
+              <h3 class="card-title">Royal White Marble Finish</h3>
+              <p class="card-desc">Drawing room aur hall ke liye mirror-shine Italian marble look vitrified tiles.</p>
+              <div class="card-rate"><span>Andazan Rate</span><span class="mono">₹52 – ₹85 / sq.ft</span></div>
+            </div>
+          </div>
+          <div class="card-foot">
+            <button type="button" class="btn btn-dark select-design-btn" data-design="Royal White Marble Finish (2x4 ft)">Is Design Ka Order Dein</button>
+          </div>
+        </article>
+
+        <article class="card design-item" data-cat="kitchen-bath">
+          <div>
+            <div class="card-img-wrap">
+              <div class="card-fallback">Emerald 3D Designer Wall Tile</div>
+              <img src="https://ais-pre-qfbc32ltuqaph4oa5cbkns-956957404491.asia-northeast1.run.app/src/assets/images/design_3d_bathroom_wall_1796137463135.jpg" alt="Emerald 3D Wall Tile" referrerpolicy="no-referrer" />
+            </div>
+            <div class="card-body">
+              <p class="card-meta">Bathroom &amp; Kitchen · 12×18 in · Satin Matte</p>
+              <h3 class="card-title">Emerald 3D Designer Wall Tile</h3>
+              <p class="card-desc">Colorful 3D geometric tiles, waterproof adhesive aur epoxy grouting ke saath.</p>
+              <div class="card-rate"><span>Andazan Rate</span><span class="mono">₹42 – ₹68 / sq.ft</span></div>
+            </div>
+          </div>
+          <div class="card-foot">
+            <button type="button" class="btn btn-dark select-design-btn" data-design="Emerald 3D Designer Wall Tile (12x18 in)">Is Design Ka Order Dein</button>
+          </div>
+        </article>
+
+        <article class="card design-item" data-cat="marble-granite">
+          <div>
+            <div class="card-img-wrap">
+              <div class="card-fallback">Black Galaxy Granite &amp; Kitchen Top</div>
+              <img src="https://ais-pre-qfbc32ltuqaph4oa5cbkns-956957404491.asia-northeast1.run.app/src/assets/images/design_black_galaxy_granite_1796137462464.jpg" alt="Black Galaxy Granite" referrerpolicy="no-referrer" />
+            </div>
+            <div class="card-body">
+              <p class="card-meta">Marble &amp; Granite · Custom Slab · Mirror Polish</p>
+              <h3 class="card-title">Black Galaxy Granite &amp; Kitchen Top</h3>
+              <p class="card-desc">Kitchen platform, sink cutout aur designer backsplash tiles ki mazboot fitting.</p>
+              <div class="card-rate"><span>Andazan Rate</span><span class="mono">₹135 – ₹220 / sq.ft</span></div>
+            </div>
+          </div>
+          <div class="card-foot">
+            <button type="button" class="btn btn-dark select-design-btn" data-design="Black Galaxy Granite & Kitchen Top">Is Design Ka Order Dein</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Finished Italian Marble & Granite Project Gallery + Lightbox -->
+  <section id="project-gallery" class="section" style="padding-top: 8px;">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker" style="color: var(--gold);">Completed Marble &amp; Granite Work</p>
+          <h2 class="section-title">Taiyar Project Gallery (Touch karke Bada Dekhein)</h2>
+          <p class="section-sub">Italian Statuario hall, backlit Onyx mandir aur waterfall granite island work.</p>
+        </div>
+      </div>
+
+      <div class="cards-grid" id="gallery-grid">
+        <button type="button" class="gallery-card" data-idx="0">
+          <div class="card-img-wrap">
+            <div class="card-fallback">Book-Matched Statuario Italian Marble Hall</div>
+            <img src="https://ais-pre-qfbc32ltuqaph4oa5cbkns-956957404491.asia-northeast1.run.app/src/assets/images/project_italian_statuario_hall_1796139479097.jpg" alt="Statuario Marble Hall" referrerpolicy="no-referrer" />
+            <span class="gallery-badge">Lightbox</span>
+            <div class="gallery-overlay">
+              <small style="color:#FCD34D;">Italian Marble · 1180 sq.ft</small>
+              <strong>Book-Matched Statuario Hall</strong>
+            </div>
+          </div>
+          <div class="gallery-foot"><span>Parasia Road, Chhindwara</span><span class="mono">8 Din</span></div>
+        </button>
+
+        <button type="button" class="gallery-card" data-idx="1">
+          <div class="card-img-wrap">
+            <div class="card-fallback">Crema Marfil &amp; Backlit Honey Onyx Mandir</div>
+            <img src="https://ais-pre-qfbc32ltuqaph4oa5cbkns-956957404491.asia-northeast1.run.app/src/assets/images/project_granite_pooja_mandap_1796139479158.jpg" alt="Crema Marfil Onyx" referrerpolicy="no-referrer" />
+            <span class="gallery-badge">Lightbox</span>
+            <div class="gallery-overlay">
+              <small style="color:#FCD34D;">Italian Marble · 640 sq.ft</small>
+              <strong>Crema Marfil &amp; Onyx Mandir</strong>
+            </div>
+          </div>
+          <div class="gallery-foot"><span>Civil Lines, Chhindwara</span><span class="mono">6 Din</span></div>
+        </button>
+
+        <button type="button" class="gallery-card" data-idx="2">
+          <div class="card-img-wrap">
+            <div class="card-fallback">Waterfall Mitered Granite Kitchen Island</div>
+            <img src="https://ais-pre-qfbc32ltuqaph4oa5cbkns-956957404491.asia-northeast1.run.app/src/assets/images/project_kitchen_island_granite_1796139479174.jpg" alt="Granite Kitchen Island" referrerpolicy="no-referrer" />
+            <span class="gallery-badge">Lightbox</span>
+            <div class="gallery-overlay">
+              <small style="color:#FCD34D;">Granite Work · 320 sq.ft</small>
+              <strong>Waterfall Granite Kitchen Island</strong>
+            </div>
+          </div>
+          <div class="gallery-foot"><span>Pataleshwar, Chhindwara</span><span class="mono">4 Din</span></div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craftsmanship Section -->
+  <section id="fitting-work" class="section-dark">
+    <div class="container craft-grid">
+      <div class="hero-media" style="min-height: 240px;">
+        <img
+          src="https://ais-pre-qfbc32ltuqaph4oa5cbkns-956957404491.asia-northeast1.run.app/src/assets/images/craft_tile_fitting_team_1796137463577.jpg"
+          alt="Mistri tile cutting and fitting"
+          referrerpolicy="no-referrer"
+        />
+      </div>
+      <div>
+        <p class="hero-kicker">Hamari Fitting Quality</p>
+        <h2 class="section-title" style="color:#FFFFFF;">Tails Aur Marble Ki Safai Se Mazboot Fitting</h2>
+        <p style="color:#D6D3D1; font-size:14px; margin-top:10px;">
+          Wet diamond machine cutting, spirit level, tile spacers aur waterproof epoxy grouting ke saath zero-hollow guarantee.
+        </p>
+        <div class="steps-grid">
+          <div class="step-box"><strong>01.</strong> Laser Level &amp; Slope Check</div>
+          <div class="step-box"><strong>02.</strong> Wet Diamond Machine Cut</div>
+          <div class="step-box"><strong>03.</strong> Full Adhesive Mortar Bed</div>
+          <div class="step-box"><strong>04.</strong> Stain-Proof Epoxy Grout</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Area & Fitting Cost Calculator -->
+  <section id="calculator" class="section">
+    <div class="container">
+      <div class="calc-wrap">
+        <div class="calc-left">
+          <p class="kicker" style="color: var(--gold);">Instant Room Estimator</p>
+          <h2 class="section-title">Area Aur Fitting Kharcha Calculator</h2>
+          <p class="section-sub">Kamre ki lambai aur chaudai (Feet mein) daal kar box aur kharcha dekhein.</p>
+
+          <div class="preset-row" id="room-presets">
+            <button type="button" class="preset-btn" data-l="15" data-w="12">12×15 Hall</button>
+            <button type="button" class="preset-btn active" data-l="12" data-w="10">10×12 Room</button>
+            <button type="button" class="preset-btn" data-l="10" data-w="8">8×10 Kitchen</button>
+            <button type="button" class="preset-btn" data-l="8" data-w="6">6×8 Bath</button>
+          </div>
+
+          <div class="form-grid">
+            <div>
+              <label for="calc-len">Lambai (Length in Feet)</label>
+              <input id="calc-len" type="number" min="1" max="500" step="0.5" value="12" class="mono" />
+            </div>
+            <div>
+              <label for="calc-wid">Chaudai (Width in Feet)</label>
+              <input id="calc-wid" type="number" min="1" max="500" step="0.5" value="10" class="mono" />
+            </div>
+            <div>
+              <label for="calc-size">Tile / Stone Format</label>
+              <select id="calc-size">
+                <option value="2x4">2×4 Feet (16 sq.ft/box)</option>
+                <option value="2x2">2×2 Feet (16 sq.ft/box)</option>
+                <option value="12x18">12×18 Inch Wall (9 sq.ft/box)</option>
+                <option value="slab">Marble / Granite Slab</option>
+              </select>
+            </div>
+            <div>
+              <label for="calc-mode">Service Type</label>
+              <select id="calc-mode">
+                <option value="both">Tiles + Mistri Fitting Dono</option>
+                <option value="fitting">Sirf Fitting Mistri</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-right">
+          <div>
+            <p style="font-size:12px; color:#CCFBF1; font-weight:600;">Andazan Estimate (+10% cutting wastage)</p>
+            <p id="res-total" class="calc-total mono">₹8,712 – ₹14,388</p>
+            <div class="calc-rows">
+              <div class="calc-row"><span>Net Room Area</span><strong id="res-area" class="mono">120 sq.ft</strong></div>
+              <div class="calc-row"><span>With Wastage</span><strong id="res-eff" class="mono">132 sq.ft</strong></div>
+              <div class="calc-row"><span>Boxes / Slabs</span><strong id="res-boxes" class="mono" style="color:#FCD34D;">9 Boxes</strong></div>
+            </div>
+          </div>
+          <button type="button" id="attach-calc-btn" class="btn btn-gold" style="width:100%; margin-top:20px;">
+            Estimate Order Form Mein Jodein
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Form & Contact -->
+  <section id="booking" class="section-warm">
+    <div class="container booking-grid">
+      <div class="booking-card">
+        <p class="kicker" style="color: var(--terracotta);">Free Site Visit &amp; Booking</p>
+        <h2 class="section-title">Fitting &amp; Site Visit Order Form</h2>
+        <p class="section-sub" style="margin-bottom:18px;">Apni jankari bhar kar booking slip banayein aur WhatsApp par bhejein.</p>
+
+        <form id="booking-form" novalidate>
+          <div class="form-grid">
+            <div>
+              <label for="cust-name">Aapka Naam *</label>
+              <input id="cust-name" type="text" maxlength="60" required placeholder="Jaise: Ramesh Sharma" />
+              <div id="err-name" class="error-msg"></div>
+            </div>
+            <div>
+              <label for="cust-phone">10-Digit Mobile Number *</label>
+              <input id="cust-phone" type="tel" inputmode="numeric" maxlength="10" required placeholder="98XXXXXXXX" class="mono" />
+              <div id="err-phone" class="error-msg"></div>
+            </div>
+            <div>
+              <label for="cust-area">Chhindwara Area / Mohalla *</label>
+              <input id="cust-area" type="text" maxlength="80" required value="Pataleshwar" placeholder="Pataleshwar, Parasia Road..." />
+              <div id="err-area" class="error-msg"></div>
+            </div>
+            <div>
+              <label for="cust-design">Pasandida Design</label>
+              <input id="cust-design" type="text" maxlength="90" placeholder="Site visit par pasand karenge" />
+            </div>
+          </div>
+
+          <div style="margin-top: 12px;">
+            <label for="cust-estimate">Calculator Estimate (Optional)</label>
+            <input id="cust-estimate" type="text" readonly placeholder="Calculator se automatically jud jayega" class="mono" style="background:#F5F5F4; font-size:13px;" />
+          </div>
+
+          <button type="submit" class="btn btn-gold" style="width:100%; margin-top:16px;">
+            Booking Slip Banayein
+          </button>
+        </form>
+
+        <!-- Verified Booking Slip (Safe textContent only) -->
+        <div id="booking-slip" class="slip-box" aria-live="polite">
+          <strong style="color:#166534;">Booking Slip Taiyar Hai! (<span id="slip-ref" class="mono"></span>)</strong>
+          <div class="slip-list">
+            <div>Naam: <strong id="slip-name"></strong></div>
+            <div>Mobile: <strong id="slip-phone" class="mono"></strong></div>
+            <div>Area: <strong id="slip-area"></strong></div>
+            <div>Design: <strong id="slip-design"></strong></div>
+            <div id="slip-est-row" class="hidden">Estimate: <strong id="slip-est" class="mono"></strong></div>
+          </div>
+          <a id="wa-send-link" href="https://wa.me/919131530687" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="width:100%;">
+            WhatsApp Par Order Bhejein (+91 9131530687)
+          </a>
+        </div>
+      </div>
+
+      <aside id="contact" class="contact-card">
+        <p class="hero-kicker">Decor Stone &amp; Tile Hub</p>
+        <h3 style="font-size:26px; color:#FFFFFF; margin-bottom:10px;">Harish Home Flooring &amp; Fitting</h3>
+        <p style="font-size:14px; color:#D6D3D1; margin-bottom:18px;">
+          Showroom par live tiles aur marble samples dekhein ya free site visit ke liye seedha phone karein.
+        </p>
+        <div style="font-size:14px; display:grid; gap:10px; margin-bottom:22px;">
+          <div><strong>Address:</strong> Pataleshwar, Chhota Baba Mandir, Chhindwara (M.P.)</div>
+          <div><strong>Phone / WhatsApp:</strong> <span class="mono" style="color:#FBBF24;">+91 9131530687</span></div>
+          <div><strong>Timing:</strong> Somwar – Raviwar · 9:00 AM – 8:30 PM</div>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+          <a href="tel:+919131530687" class="btn" style="background:#FFFFFF; color:#1C1917;">Call Now</a>
+          <a href="https://wa.me/919131530687" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">WhatsApp</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <span id="lb-counter" class="mono" style="font-size:13px; color:#FBBF24;">1 / 3</span>
+        <div style="display:flex; gap:8px;">
+          <button type="button" id="lb-prev" class="icon-btn" aria-label="Previous">&#8249;</button>
+          <button type="button" id="lb-next" class="icon-btn" aria-label="Next">&#8250;</button>
+          <button type="button" id="lb-close" class="icon-btn" aria-label="Close">&times;</button>
+        </div>
+      </div>
+      <img id="lb-img" class="modal-img" src="" alt="" referrerpolicy="no-referrer" />
+      <div class="modal-body">
+        <p id="lb-meta" class="kicker" style="color: var(--teal);"></p>
+        <h3 id="lb-title" style="font-size:24px; margin-bottom:8px;"></h3>
+        <p id="lb-desc" style="font-size:14px; color:var(--muted); margin-bottom:14px;"></p>
+        <button type="button" id="lb-order-btn" class="btn btn-gold" style="width:100%;">Is Jaisa Kaam Book Karein</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Android Mobile Sticky Action Bar -->
+  <div class="mobile-bar">
+    <a href="tel:+919131530687" class="btn" style="background:#FFFFFF; color:#1C1917;">Call +91 9131530687</a>
+    <a href="#booking" class="btn btn-gold">Order / Free Visit</a>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var RATES = {
+        '2x4': { box: 16, matMin: 48, matMax: 85, fitMin: 18, fitMax: 24, unit: 'Boxes' },
+        '2x2': { box: 16, matMin: 35, matMax: 60, fitMin: 15, fitMax: 20, unit: 'Boxes' },
+        '12x18': { box: 9, matMin: 38, matMax: 68, fitMin: 20, fitMax: 26, unit: 'Boxes' },
+        'slab': { box: 25, matMin: 95, matMax: 210, fitMin: 30, fitMax: 45, unit: 'Slabs' }
+      };
+
+      var PROJECTS = [
+        {
+          title: 'Book-Matched Statuario Hall & Brass Inlay',
+          meta: 'Italian Marble · Parasia Road, Chhindwara · 1180 sq.ft · 8 Din',
+          desc: 'Poore drawing room aur TV backdrop par veins ko milakar (book-match) fitting aur mirror diamond polish.',
+          img: 'https://ais-pre-qfbc32ltuqaph4oa5cbkns-956957404491.asia-northeast1.run.app/src/assets/images/project_italian_statuario_hall_1796139479097.jpg'
+        },
+        {
+          title: 'Crema Marfil Foyer & Backlit Onyx Mandir',
+          meta: 'Italian Marble · Civil Lines, Chhindwara · 640 sq.ft · 6 Din',
+          desc: 'Entrance foyer aur pooja mandir mein seamless Crema Marfil cladding aur backlit honey onyx panel.',
+          img: 'https://ais-pre-qfbc32ltuqaph4oa5cbkns-956957404491.asia-northeast1.run.app/src/assets/images/project_granite_pooja_mandap_1796139479158.jpg'
+        },
+        {
+          title: 'Waterfall Mitered Granite Kitchen Island',
+          meta: 'Granite Work · Pataleshwar, Chhindwara · 320 sq.ft · 4 Din',
+          desc: '45-degree miter joint waterfall edge aur under-mount double sink cutout ke saath granite kitchen island.',
+          img: 'https://ais-pre-qfbc32ltuqaph4oa5cbkns-956957404491.asia-northeast1.run.app/src/assets/images/project_kitchen_island_granite_1796139479174.jpg'
+        }
+      ];
+
+      function sanitizeText(val, maxLen) {
+        return String(val || '').replace(/[\u0000-\u001F\u007F<>]/g, '').trim().slice(0, maxLen);
+      }
+
+      // Hide broken remote images gracefully when offline on Android
+      document.querySelectorAll('img').forEach(function (img) {
+        img.addEventListener('error', function () {
+          img.style.display = 'none';
+        });
+      });
+
+      // Design Category Tabs
+      var tabBtns = document.querySelectorAll('#design-tabs .tab-btn');
+      var designItems = document.querySelectorAll('#design-grid .design-item');
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          tabBtns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          designItems.forEach(function (item) {
+            var cat = item.getAttribute('data-cat');
+            item.classList.toggle('hidden', filter !== 'all' && cat !== filter);
+          });
+        });
+      });
+
+      // Design Order Buttons
+      document.querySelectorAll('.select-design-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var name = btn.getAttribute('data-design') || '';
+          document.getElementById('cust-design').value = sanitizeText(name, 90);
+          document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      // Lightbox Logic
+      var currentIdx = 0;
+      var modal = document.getElementById('lightbox-modal');
+      var lbImg = document.getElementById('lb-img');
+      var lbMeta = document.getElementById('lb-meta');
+      var lbTitle = document.getElementById('lb-title');
+      var lbDesc = document.getElementById('lb-desc');
+      var lbCounter = document.getElementById('lb-counter');
+
+      function renderLightbox(idx) {
+        currentIdx = (idx + PROJECTS.length) % PROJECTS.length;
+        var p = PROJECTS[currentIdx];
+        lbImg.style.display = 'block';
+        lbImg.src = p.img;
+        lbImg.alt = p.title;
+        lbCounter.textContent = (currentIdx + 1) + ' / ' + PROJECTS.length;
+        lbMeta.textContent = p.meta;
+        lbTitle.textContent = p.title;
+        lbDesc.textContent = p.desc;
+        modal.classList.add('open');
+      }
+
+      document.querySelectorAll('#gallery-grid .gallery-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          var idx = parseInt(card.getAttribute('data-idx') || '0', 10);
+          renderLightbox(idx);
+        });
+      });
+
+      document.getElementById('lb-prev').addEventListener('click', function () { renderLightbox(currentIdx - 1); });
+      document.getElementById('lb-next').addEventListener('click', function () { renderLightbox(currentIdx + 1); });
+      document.getElementById('lb-close').addEventListener('click', function () { modal.classList.remove('open'); });
+      modal.addEventListener('click', function (e) { if (e.target === modal) modal.classList.remove('open'); });
+      document.getElementById('lb-order-btn').addEventListener('click', function () {
+        document.getElementById('cust-design').value = PROJECTS[currentIdx].title;
+        modal.classList.remove('open');
+        document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      // Calculator Logic
+      var lenInput = document.getElementById('calc-len');
+      var widInput = document.getElementById('calc-wid');
+      var sizeSelect = document.getElementById('calc-size');
+      var modeSelect = document.getElementById('calc-mode');
+
+      function updateCalculator() {
+        var len = Math.min(500, Math.max(0, parseFloat(lenInput.value) || 0));
+        var wid = Math.min(500, Math.max(0, parseFloat(widInput.value) || 0));
+        var r = RATES[sizeSelect.value] || RATES['2x4'];
+        var includeMat = modeSelect.value === 'both';
+
+        var net = Math.round(len * wid * 10) / 10;
+        var eff = net > 0 ? Math.ceil(net * 1.1) : 0;
+        var boxes = eff > 0 ? Math.max(1, Math.ceil(eff / r.box)) : 0;
+        var minTotal = eff * (r.fitMin + (includeMat ? r.matMin : 0));
+        var maxTotal = eff * (r.fitMax + (includeMat ? r.matMax : 0));
+
+        document.getElementById('res-area').textContent = net + ' sq.ft';
+        document.getElementById('res-eff').textContent = eff + ' sq.ft';
+        document.getElementById('res-boxes').textContent = boxes + ' ' + r.unit;
+        document.getElementById('res-total').textContent =
+          '₹' + minTotal.toLocaleString('en-IN') + ' – ₹' + maxTotal.toLocaleString('en-IN');
+      }
+
+      document.querySelectorAll('#room-presets .preset-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('#room-presets .preset-btn').forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          lenInput.value = btn.getAttribute('data-l') || '12';
+          widInput.value = btn.getAttribute('data-w') || '10';
+          updateCalculator();
+        });
+      });
+
+      lenInput.addEventListener('input', updateCalculator);
+      widInput.addEventListener('input', updateCalculator);
+      sizeSelect.addEventListener('change', updateCalculator);
+      modeSelect.addEventListener('change', updateCalculator);
+
+      document.getElementById('attach-calc-btn').addEventListener('click', function () {
+        var eff = document.getElementById('res-eff').textContent;
+        var boxes = document.getElementById('res-boxes').textContent;
+        var total = document.getElementById('res-total').textContent;
+        document.getElementById('cust-estimate').value = eff + ' | ' + boxes + ' | ' + total;
+        document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      // Booking Form Validation & Secure WhatsApp Dispatch
+      var phoneInput = document.getElementById('cust-phone');
+      phoneInput.addEventListener('input', function () {
+        phoneInput.value = phoneInput.value.replace(/\D/g, '').slice(0, 10);
+      });
+
+      document.getElementById('booking-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = sanitizeText(document.getElementById('cust-name').value, 60);
+        var phone = phoneInput.value.replace(/\D/g, '').slice(0, 10);
+        var area = sanitizeText(document.getElementById('cust-area').value, 80);
+        var design = sanitizeText(document.getElementById('cust-design').value, 90) || 'Site visit par pasand karenge';
+        var est = sanitizeText(document.getElementById('cust-estimate').value, 90);
+
+        var errName = document.getElementById('err-name');
+        var errPhone = document.getElementById('err-phone');
+        var errArea = document.getElementById('err-area');
+        errName.textContent = '';
+        errPhone.textContent = '';
+        errArea.textContent = '';
+
+        var valid = true;
+        if (name.length < 2) {
+          errName.textContent = 'Kripya apna poora naam likhein.';
+          valid = false;
+        }
+        if (!/^[6-9]\d{9}$/.test(phone)) {
+          errPhone.textContent = 'Sahi 10-digit mobile number daalein.';
+          valid = false;
+        }
+        if (area.length < 2) {
+          errArea.textContent = 'Chhindwara ka area ya mohalla likhein.';
+          valid = false;
+        }
+        if (!valid) return;
+
+        var refNum = 1000 + Math.floor((window.crypto ? window.crypto.getRandomValues(new Uint32Array(1))[0] / 4294967296 : Math.random()) * 9000);
+        var refId = 'HHF-' + refNum;
+
+        document.getElementById('slip-ref').textContent = refId;
+        document.getElementById('slip-name').textContent = name;
+        document.getElementById('slip-phone').textContent = '+91 ' + phone;
+        document.getElementById('slip-area').textContent = area + ', Chhindwara';
+        document.getElementById('slip-design').textContent = design;
+
+        var estRow = document.getElementById('slip-est-row');
+        if (est) {
+          document.getElementById('slip-est').textContent = est;
+          estRow.classList.remove('hidden');
+        } else {
+          estRow.classList.add('hidden');
+        }
+
+        var waLines = [
+          '*Namaste Harish Home Flooring & Fitting!*',
+          'Ref: ' + refId,
+          'Name: ' + name,
+          'Mobile: ' + phone,
+          'Area: ' + area + ', Chhindwara',
+          'Design: ' + design
+        ];
+        if (est) waLines.push('Estimate: ' + est);
+
+        var waLink = document.getElementById('wa-send-link');
+        waLink.href = 'https://wa.me/919131530687?text=' + encodeURIComponent(waLines.join('\n'));
+        document.getElementById('booking-slip').classList.add('show');
+      });
+
+      updateCalculator();
+    })();
+  </script>
+</body>
+</html>
